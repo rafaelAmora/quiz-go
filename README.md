@@ -9,7 +9,7 @@ Um jogo de quiz interativo via terminal que lê perguntas de um arquivo CSV. Pro
 ## Como usar
 
 ```bash
-git clone https://github.com/seu-usuario/quiz-go.git
+git clone https://github.com/rafaelAmora/quiz-go.git
 cd quiz-go
 go run main.go
 ```
